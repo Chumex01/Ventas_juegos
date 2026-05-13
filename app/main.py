@@ -11,6 +11,8 @@ from app.routers import roles
 from app.routers import usuarios # <-- IMPORTA EL ROUTER DE USUARIOS (AUTH)
 from app.routers import auth # <-- IMPORTA EL ROUTER DE AUTENTICACIÓN
 
+import utils.transport
+import utils.session
 # --- CREACIÓN DE TABLAS AL INICIAR ---
 @asynccontextmanager
 async def lifespan(app: FastAPI):
